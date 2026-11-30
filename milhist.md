@@ -29,7 +29,7 @@ VOLUME I  31e siècle av. J.-C. — VIe siècle après J.- C.
      Chapitre 3 : L'art militaire de la Macédoine antique et des Etats helléniques
      Chapitre 4 : Le développement de l’art militaire lors des guerres puniques et macédoniennes aux IIIe–IIe siècles av. J.-C.
      Chapitre 5 : Le développement de l’art militaire dans les guerres des peuples qui combattirent la Rome propriétaire d’esclaves au Ier siècle av. J.-C.
-     Chapitre 6 : Le développement de l’art militaire lors des guerres des peuples qui combattirent l’Empire esclave-esclave romain aux Ier–IVe siècles                        après J.-C.
+     Chapitre 6 : Le développement de l’art militaire lors des guerres des peuples qui combattirent l’Empire esclave-esclave romain aux Ier–IVe siècles après J.-C.
      Chapitre 7 : Le développement de l’art militaire lors des guerres des peuples qui combattirent l’Empire romain d’Orient aux Ve et VIe siècles 
 
 VOLUME II  VIe–XVIe siècles
