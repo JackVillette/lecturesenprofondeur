@@ -115,6 +115,8 @@ Collectif :
 
 - Histoire de l'Art de la Guerre - H. Delbrück
 
+- Histoire de l'Art Militaire - E. Razine
+
 - Principes tactique et stratégique du présent - S. Schlichting
 
 - Invasion 1914 : Du Plan Schlieffen à la Bataille de la Marne - I. Senior
