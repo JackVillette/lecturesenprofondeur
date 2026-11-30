@@ -24,7 +24,7 @@ permalink: /milhist/
 
 VOLUME I  31e siècle av. J.-C. — VIe siècle après J.- C.
     
-     Chapitre 1 : L'art militaire des peuples anciens
+     Chapitre 1 : [L'art militaire des peuples anciens](ThéorieCombat.pdf)
      Chapitre 2 : L'art militaire de la Grèce propriétaire d'esclaves
      Chapitre 3 : L'art militaire de la Macédoine antique et des Etats helléniques
      Chapitre 4 : Le développement de l’art militaire lors des guerres puniques et macédoniennes aux IIIe–IIe siècles av. J.-C.
