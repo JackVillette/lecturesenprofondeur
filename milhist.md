@@ -56,7 +56,7 @@ VOLUME III  XVIe–XVIIe siècles
    
      Chapitre 1 : L’art militaire dans les guerres de l’État russe au tournant du XVIIe siècle
      Chapitre 2 : L’art de l’insurrection armée lors de la première guerre paysanne dans l’État russe en 1606–1607
-     Chapitre 3 : Art militaire dans les guerres du peuple russe pour son indépendance contre l’intervention des seigneurs féodaux polono-lituaniens et                       des Suédois en 1607–1615
+     Chapitre 3 : Art militaire dans les guerres du peuple russe pour son indépendance contre l’intervention des seigneurs féodaux polono-lituaniens et des Suédois en 1607–1615
      Chapitre 4 : L’art militaire dans les guerres de l’État russe au XVIIe siècle
      Chapitre 5 : Art militaire dans la guerre de libération du peuple ukrainien 1648–1654
  
@@ -64,7 +64,7 @@ VOLUME III  XVIe–XVIIe siècles
    
      Chapitre 6 : L’art militaire lors de la guerre d’indépendance néerlandaise 1567–1609
      Chapitre 7 : Art militaire dans les guerres pour l’établissement de l’hégémonie française en Europe occidentale (première moitié du XVIIe siècle)
-     Chapitre 8 : L’art militaire durant la guerre civile anglaise de 1642–1651 et dans les guerres pour la domination navale et l’hégémonie en Europe                        dans la seconde moitié du XVIIe siècle
+     Chapitre 8 : L’art militaire durant la guerre civile anglaise de 1642–1651 et dans les guerres pour la domination navale et l’hégémonie en Europe dans la seconde moitié du XVIIe siècle
      Chapitre 9 : Pensée militaire-théorique au XVIIe siècle
  
   Partie 3 : L’art militaire dans les guerres des peuples d’Asie et d’Amérique pour leur indépendance aux XVIe–XVIIe siècles
