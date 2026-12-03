@@ -23,7 +23,7 @@ permalink: /armeerouge/
 
 #### Règlements de terrain de l'Armée Rouge :
 - [Règlement de terrain de 1929](PU-29.pdf)
-- Instructions provisoires sur l'Organisation de la Bataille en profondeur de 1933
+- [Instructions provisoires sur l'Organisation de la Bataille en profondeur de 1933](IBP35.jpg)
 - [Règlement de terrain de 1936](PU-36.pdf)
 
 #### OPERATIONS DE LA SECONDE GUERRE MONDIALE
