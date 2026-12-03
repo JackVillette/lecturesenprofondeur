@@ -107,6 +107,8 @@ Collectif :
 
 - L'Art Opératif Militaire Soviétique - David Glantz
 
+- Principes de l'Art Opératif Soviétique - K. Brisson
+
 - L'Évolution du Système de gestion de l'industrie de défense soviétique (1921-1941) - Mikhaïl Mukhin
 
 - Masse, Mobilité et Voie de l'Armée Rouge vers l'art opératif - Jacob Kipp
