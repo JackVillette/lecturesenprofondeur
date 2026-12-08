@@ -32,10 +32,9 @@ CYCLE GUERRE RUSSO-JAPONAISE
 - Evolution de l'Art Militaire
 - L'Art de conduire un régiment
 - Clausewitz
+- La Maîtrise de l'Art Militaire
 
 - Mouvement vers le Feu
-- Evolution du Déploiement opérationnel (Guerre et Révolution n°5, 1926)
-- Fait Tactique (Guerre et Révolution n°7-8, 1934)
 
 G.S. Isserson : 
 
