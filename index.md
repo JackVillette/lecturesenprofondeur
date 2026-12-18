@@ -118,6 +118,8 @@ Collectif :
 
 - Histoire de l'Art Militaire - E. Razine
 
+- Le Débat sur la Révolution Militaire - Clifford J. Rogers
+
 - Principes tactique et stratégique du présent - S. Schlichting
 
 - Invasion 1914 : Du Plan Schlieffen à la Bataille de la Marne - I. Senior
