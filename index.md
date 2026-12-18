@@ -118,8 +118,6 @@ Collectif :
 
 - Histoire de l'Art Militaire - E. Razine
 
-- Le Débat sur la Révolution Militaire - Clifford J. Rogers
-
 - Principes tactique et stratégique du présent - S. Schlichting
 
 - Invasion 1914 : Du Plan Schlieffen à la Bataille de la Marne - I. Senior
@@ -135,6 +133,8 @@ Collectif :
 - Comprendre la guerre : Histoire et Théorie du Combat - T.N. Dupuy
 
 - De la Tactique & Des Opérations - B.A. Friedman
+
+- Le Débat sur la Révolution Militaire - Clifford J. Rogers
 
 - L'Art de la Guerre Mongol - T. May
 
