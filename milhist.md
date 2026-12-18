@@ -102,6 +102,8 @@ VOLUME III  XVIe–XVIIe siècles
 
 [De la Tactique : une théorie de la victoire dans le combat](FriedmanTactique.pdf) & [Des Opérations : Art opérationnel et disciplines militaires](FriedmanOpérations.pdf) - Brett A. Friedman
 
+[Le Débat sur la Révolution Militaire](RévolutionMilitaireDébat.pdf) - Clifford J. Rogers
+
 [L'Art de la Guerre Mongol](L'Art de la Guerre Mongol.pdf) - Timothy May
 
 [Cavalerie : Histoire de la Guerre Montée](Cavalerie.pdf) - John Ellis
